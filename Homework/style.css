@@ -1,0 +1,127 @@
+/* Reset & basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+}
+
+/* Header */
+header {
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 1.8em;
+    display: flex;
+    align-items: center;
+}
+
+header h1 i {
+    margin-right: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a i {
+    font-size: 1.3em; 
+}
+
+nav a:hover {
+    color: #3F5EFB;
+}
+
+/* Main content */
+main {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Sections as cards */
+section {
+    background: white;
+    padding: 30px 20px;
+    margin: 20px 0;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+section h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: #555;
+    font-size: 1.1em;
+}
+
+section img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Different section accents */
+.home-section { border-left: 8px solid #4CAF50; }
+.about-section { border-left: 8px solid #FF6347; }
+.contact-section { border-left: 8px solid #1E90FF; }
+
+/* Footer */
+footer {
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    color: white;
+    padding: 1.5em 1em;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav a {
+        margin: 10px 0;
+    }
+    main {
+        padding: 20px 10px;
+    }
+    section {
+        margin: 15px 0;
+        padding: 25px 15px;
+    }
+}
